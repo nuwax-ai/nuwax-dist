@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "schemaVersion": 1,
+      "id": "repo",
+      "appName": "nuwax-repo-web",
+      "entry": "/micro-apps/repo/index.html",
+      "assetBase": "/micro-apps/repo/",
+      "businessBase": "/repo",
+      "source": {
+        "branch": "main",
+        "recordedBranch": "main",
+        "moduleKey": "submodule.submodules/nuwax-repo-web",
+        "url": "https://git.yichamao.com/agent-platform/nuwax-repo-web.git",
+        "commit": "2b05a69cf5803f1d95143cb28cdb61ef9517ae0d"
+      },
+      "projectDir": ".",
+      "workspaceMode": "project-workspace",
+      "buildEnvironment": {},
+      "typecheck": {
+        "status": "matched-upstream-baseline",
+        "upstreamDiagnostics": 68,
+        "adapterDiagnostics": 68,
+        "newDiagnostics": 0,
+        "baselineSha256": "ef32dee08ff1523651f36df67b0130c2dd78fa85934c6151b3f4fd4f6c28cb59",
+        "command": [
+          "exec",
+          "tsc",
+          "-b",
+          "--pretty",
+          "false",
+          "--force"
+        ]
+      },
+      "adapter": {
+        "sha256": "4704bcfecc24fcbdbb25c553a42d5e183c9f376d1ca12479901af82bd5258743",
+        "files": [
+          "adapter.json",
+          "adapter.patch",
+          "overlay/scope-styles.d.mts",
+          "overlay/scope-styles.mjs",
+          "overlay/src/host.css",
+          "overlay/src/HostRouter.tsx",
+          "overlay/src/hostRuntime.ts",
+          "overlay/src/lib/treeBroadcast.ts",
+          "overlay/src/main.tsx",
+          "overlay/src/qiankun-setup.ts",
+          "overlay/vite.config.ts"
+        ]
+      },
+      "toolchain": {
+        "node": "v24.22.1",
+        "pnpm": "10.27.0",
+        "qiankun": "2.10.17-beta.0",
+        "@tiny-codes/vite-plugin-qiankun": "2.4.0"
+      },
+      "builtAt": "2026-12-04T11:02:47.895Z",
+      "cache": {
+        "key": "2c5f1d6f9eee6cc522ae99371442655367c5b596262e6024b1a6fb053b829af8",
+        "hit": false
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "message",
+      "appName": "nuwax-im-web",
+      "entry": "/micro-apps/message/index.html",
+      "assetBase": "/micro-apps/message/",
+      "businessBase": "/instant-message",
+      "source": {
+        "branch": "main",
+        "recordedBranch": "main",
+        "moduleKey": "submodule.submodules/nuwax-im",
+        "url": "https://git.yichamao.com/agent-platform/nuwax-im.git",
+        "commit": "c1a4861bfb27c567fad2db1b3912dfb2f1f7e0d9"
+      },
+      "projectDir": "nuwax-im-web",
+      "workspaceMode": "standalone",
+      "buildEnvironment": {
+        "VITE_IM_AUTH_MODE": "platform"
+      },
+      "adapter": {
+        "sha256": "b81f4a2dd17cf2b10fcf74931a33fd3472d65c3df523623f1144a8009e1aa84d",
+        "files": [
+          "adapter.json",
+          "adapter.patch",
+          "overlay/imEntryRedirect.d.ts",
+          "overlay/imEntryRedirect.js",
+          "overlay/index.html",
+          "overlay/scope-styles.d.mts",
+          "overlay/scope-styles.mjs",
+          "overlay/src/host.css",
+          "overlay/src/hostRuntime.ts",
+          "overlay/src/main.tsx",
+          "overlay/src/meetingWindowStyles.ts",
+          "overlay/src/qiankun-setup.ts",
+          "overlay/src/unreadReconcile.ts",
+          "overlay/vite.config.ts"
+        ]
+      },
+      "toolchain": {
+        "node": "v24.22.1",
+        "pnpm": "10.27.0",
+        "qiankun": "2.10.17-beta.0",
+        "@tiny-codes/vite-plugin-qiankun": "2.4.0"
+      },
+      "builtAt": "2026-12-04T11:03:23.568Z",
+      "cache": {
+        "key": "a7c45ea4a486794f73fbe554c24253f76d4588607a461a7425bdf7ca86d436dd",
+        "hit": false
+      }
+    }
+  ]
+}

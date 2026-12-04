@@ -1,0 +1,1 @@
+var e=/MicroMessenger/i,t=/Android|iPhone|iPod|iPad|Mobile|HarmonyOS|Windows Phone/i;function n(n=navigator.userAgent){return e.test(n)||t.test(n)}export{n as t};
